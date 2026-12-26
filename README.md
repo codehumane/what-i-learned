@@ -103,6 +103,7 @@
 - [두려움 없는 조직](/book/tfo/README.md)
 - [일 잘하는 엔지니어의 생각 기법](/book/htmtf/README.md)
 - [구글의 아침은 자유가 시작된다](/book/work-rules/README.md)
+- [다시, 소프트웨어 엔지니어](/book/fose/README.md)
 
 # DOCUMENT
 
