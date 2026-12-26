@@ -136,3 +136,7 @@
 - [GitHub Developer Productivity at 30 Billion Messages per Day](/document/github-developer-productivity.md)
 - [DORA’s software delivery performance metrics](/document/dora-metrics.md)
 - [re:Work — Understand team effectiveness](/document/rework-understand-team-effectiveness.md)
+
+# VIDEO
+
+- [Lex Fridman #507 — Anthropic, Claude, Claude Code, AI Agents & the Future of Programming](/video/lex-fridman-507-claude-code-and-future-of-programming.md)
