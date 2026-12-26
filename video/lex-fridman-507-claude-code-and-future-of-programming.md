@@ -147,7 +147,7 @@
 
 멀티 에이전트로 '지능적 이득'을 얻으려면 에이전트 배치 구조(Agent Topologies: 수평 협업, 계층형, 네트워크형 등)를 통해 토큰과 컨텍스트를 생산적으로 써야 함.
 
-- **토큰에 서로 다른 직무 부여 (`Tokens should have jobs`)**
+- **토큰에 서로 다른 직무 부여 ([`Tokens should have jobs`](/video/tokens-should-have-jobs.md))**
   - 모든 에이전트를 단순 실행(Execution)에만 쓰지 않고 역할을 분리함
   - 결과물을 채점해 통과할 때까지 재시도시키는 채점자(Grader), 더 큰 모델 기반의 조언자(Advisor), 과거 세션을 복기해 기억을 정제하는 드리밍(Dreaming) 역할을 두면 같은 토큰 예산으로 훨씬 나은 결과를 얻음
 - **분리된 컨텍스트 창 활용**
