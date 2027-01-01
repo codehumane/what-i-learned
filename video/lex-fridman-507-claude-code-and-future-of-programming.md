@@ -4,7 +4,7 @@
 - 공식 대본: [https://lexfridman.com/boris-cherny-katelyn-lesse-transcript](https://lexfridman.com/boris-cherny-katelyn-lesse-transcript)
 - 출연자
   - 보리스 체르니(Boris Cherny): 앤트로픽 Claude Code 창시자 겸 총괄 리드
-  - 케이틀린 레시(Katelyn Lesse): 앤트로픽 Claude Platform Engineering 총괄 (Messages API, 멀티 클라우드·리전 분산 서빙, 인증, MCP 등 핵심 인프라 담당)
+  - 케이틀린 레시(Katelyn Lesse): 앤트로픽 Claude Platform Engineering 총괄
 
 ## 1. 100% AI 코딩과 세 번째 추상화 도약
 
