@@ -4,31 +4,42 @@
 
 ## 저장소 구조
 
-- `README.md`: 전체 목차 (`# TIL`, `# BOOK`, `# DOCUMENT`)
+- `README.md`: 전체 목차 (`# TIL`, `# BOOK`, `# DOCUMENT`, `# VIDEO`, `# BACKLOG`)
+- `BACKLOG.md`: 앞으로 읽거나 볼 책·영상·문서 후보 목록
 - `book/<slug>/README.md`: 도서 정리 문서 (`<slug>`는 영문 소문자 케밥 케이스 또는 원제 약어, 예: `work-rules`, `htmtf`, `tfo`)
 - `document/<slug>.md`: 아티클·공식 문서 등 단편 기술/조직 문서 정리
+- `video/<slug>.md`: 영상·강연·팟캐스트 정리 문서
 - `til/<YYYY>/<YYYY>-<N>Q.md`: 분기별 TIL(Today I Learned) 기록
 
 ## 문서 작성 스타일
 
-- **문체**: 간결한 개조식(`-`)과 명사형/음슴체 종결(`~함`, `~임`, `~것`)을 기본으로 사용합니다.
+- **문체**: 간결한 개조식(`-`)을 기본으로 하며, **명사 종결을 우선**합니다(예: `목록에서 삭제`, `원칙 제시`). 명사 종결이 어색한 경우에만 음슴체(`~함`, `~임`, `~것`)를 보조로 사용합니다.
 - **링크 형식**:
-  - 루트 `README.md`에서는 저장소 루트 기준 상대 경로(`/book/<slug>/README.md`, `/document/<slug>.md`, `/til/<YYYY>/<YYYY>-<N>Q.md`)를 사용합니다.
+  - 루트 `README.md`에서는 저장소 루트 기준 상대 경로(`/book/<slug>/README.md`, `/document/<slug>.md`, `/video/<slug>.md`, `/til/<YYYY>/<YYYY>-<N>Q.md`, `/BACKLOG.md`)를 사용합니다.
   - 분기별 TIL 문서에서는 GitHub `blob/master/...` 전체 URL과 URL 인코딩된 GitHub 마크다운 앵커(`#...`)를 사용합니다.
 - **TIL 항목 구성**:
   - 날짜 헤더는 `# YY.MM.DD` (예: `# 26.11.29`)
   - 책/문서 제목은 `## <제목>`
   - 정리한 챕터(`##`) 및 필요 시 하위 소제목(`###`)까지 링크 목록으로 기록합니다.
+- **BACKLOG 구성**:
+  - 매체 대신 큰 **주제별 섹션(`##`)**으로 분류합니다.
+  - 각 항목은 제목 앞에 매체 태그(`[book]`, `[video]`, `[doc]`)를 붙여 굵게 표기하고, 아래에 개조식(`-`)으로 객관 요약 2~3줄과 맨 아래 `추천 이유:` 한 줄(기존 학습 이력과의 차이·선택 기준)을 적습니다.
 
 ## 새 문서 추가 시 체크리스트
 
 1. **도서(`book/<slug>/README.md`) 새로 추가 시**
    - 루트 `README.md`의 `# BOOK` 목록 맨 아래에 링크를 추가합니다.
    - 당일 분기별 TIL(`til/<YYYY>/<YYYY>-<N>Q.md`)에 정리한 챕터 링크를 추가할지 확인합니다.
+   - 학습·정리를 마친 책이 `BACKLOG.md`에 있으면 삭제할지 확인합니다.
 2. **문서(`document/<slug>.md`) 새로 추가 시**
    - 루트 `README.md`의 `# DOCUMENT` 목록 맨 아래에 링크를 추가합니다.
    - 당일 분기별 TIL에 링크를 추가할지 확인합니다.
-3. **새 분기 TIL(`til/<YYYY>/<YYYY>-<N>Q.md`) 시작 시**
+   - 해당 문서가 `BACKLOG.md`에 있으면 삭제할지 확인합니다.
+3. **영상(`video/<slug>.md`) 새로 추가 시**
+   - 루트 `README.md`의 `# VIDEO` 목록 맨 아래에 링크를 추가합니다.
+   - 당일 분기별 TIL에 링크를 추가할지 확인합니다.
+   - 해당 영상이 `BACKLOG.md`에 있으면 삭제할지 확인합니다.
+4. **새 분기 TIL(`til/<YYYY>/<YYYY>-<N>Q.md`) 시작 시**
    - 루트 `README.md`의 `# TIL` 목록 맨 위에 링크를 추가합니다.
 
 ## Git 커밋 컨벤션
@@ -37,6 +48,10 @@
   - 예: `[book][work-rules] 8장. 두 개의 꼬리`
 - **문서 정리**: `[doc] <문서명> - <섹션명 또는 내용>`
   - 예: `[doc] 팀 효과성 - Help teams take action`
+- **영상 정리**: `[video] <영상명> - <내용>`
+  - 예: `[video] Lex Fridman #507 - Anthropic, Claude Code & Future of Programming`
+- **백로그 수정**: `[backlog] <내용>`
+  - 예: `[backlog] 추천 책·영상 목록 추가`
 - **TIL 기록**: `[til] YY.MM.DD`
   - 예: `[til] 26.11.29`
 - **루트 README 단독 수정**: `루트 리드미에 <대상> 추가`
