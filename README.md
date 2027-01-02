@@ -142,3 +142,7 @@
 
 - [Lex Fridman #507 — Anthropic, Claude, Claude Code, AI Agents & the Future of Programming](/video/lex-fridman-507-claude-code-and-future-of-programming.md)
 - [AI Engineer — Tokens Should Have Jobs (Katelyn Lesse & Angela Jiang)](/video/tokens-should-have-jobs.md)
+
+# BACKLOG
+
+- [앞으로 읽고 볼 것](/BACKLOG.md)
